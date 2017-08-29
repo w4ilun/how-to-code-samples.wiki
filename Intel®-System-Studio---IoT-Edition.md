@@ -1,4 +1,4 @@
-### How to set up
+## How to set up and run the example code
 
 This sample is already one of the IoT examples included in Intel® System Studio. To start using it, follow these steps:
 
@@ -22,3 +22,20 @@ This sample is already one of the IoT examples included in Intel® System Studio
 ![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/enter-project-name.png)
 10. Your project source files will now be available on the on the upper left of your IDE by default.<br>
 ![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/project-src-imported.png)
+
+## Configuring the example for your hardware kit
+
+To configure the example for the specific hardware kit that you are using, either Grove\* or DFRobot\*:
+
+1. From the main menu, select **Project > Properties** dialog box is displayed.
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/click-project-properties.png)
+2. Expand the section **C/C++ General**. <br>Click on the **Paths and Symbols** sub-section, and click on the **Symbols** tab.
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/click-gen-path-symbols.png)
+3. Now click on **GNU C++**, and click on the **Add** button.
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/click-gnupp-add.png)
+4. In the **Name** field, enter "INTEL_IOT_KIT". In the **Value** field, enter either "GROVEKIT" (this is the default) or "DFROBOTKIT", depending on which hardware kit you wish to use.
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/add-name-and-var.png)
+5. Your new name symbol and value will now be displayed. Click **OK**.
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/name-var-ok.png)
+6. Another dialog box will appear asking to rebuild project. Click **OK**.
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/path-symbol-rebuild-ok.png)
