@@ -1,6 +1,6 @@
-## How to set up and run the example code
+## How to set up and import example code
 
-This sample is already one of the IoT examples included in Intel® System Studio. To start using it, follow these steps:
+All of the how-to-code samples are already included in Intel® System Studio. To start using it, follow these steps:
 
 1. From the main menu, select **Intel® IoT > Import IoT Examples**.<br>
 ![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/import-iot-examples.png)
@@ -39,3 +39,13 @@ To configure the example for the specific hardware kit that you are using, eithe
 ![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/name-var-ok.png)
 6. Another dialog box will appear asking to rebuild project. Click **OK**.
 ![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/path-symbol-rebuild-ok.png)
+
+## Running the code on an Intel® IoT Platform
+
+When you're ready to run the example, click **Run** at the top menu bar in Intel® System Studio.<br>
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/cpp-run-eclipse.png)
+
+This compiles the program using the Cross G++ Compiler, links it using the Cross G++ Linker, transfers the binary to the Intel® IoT Platform, and then executes it on the board itself.
+
+After running the program, you should see output similar to the one in the image below.<br>
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/cpp-run-eclipse-successful-build.png)
