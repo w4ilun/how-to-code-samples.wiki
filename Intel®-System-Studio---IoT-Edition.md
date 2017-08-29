@@ -1,3 +1,10 @@
+## Connecting your Intel® IoT Platform to Intel® System Studio - IoT Edition
+
+1. On the **Target SSH Connections** tab, right-click your device and select **Connect**.<br>
+![](https://github.com/w4ilun/how-to-code-samples/blob/master/images/cpp/cpp-connection-eclipse-ide-win4.png)
+
+If prompted for the username and password, enter the username and password that you configured for your platform, or the defaults for the particular system.
+
 ## How to set up and import example code
 
 All of the how-to-code samples are already included in Intel® System Studio. To start using it, follow these steps:
